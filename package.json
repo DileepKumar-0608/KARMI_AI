@@ -1,0 +1,9 @@
+{
+  "name": "krami-sts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "@google/genai": "^3.7.0", "dotenv": "^16.4.7", "express": "^4.21.2", "ws": "^8.18.0" }
+}
